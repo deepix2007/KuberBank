@@ -1,0 +1,6 @@
+{
+  "name": "KUBER BANK",
+  "description": "Experience secure, simple and seamless ATM banking with Kuber Bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
